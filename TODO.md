@@ -1,0 +1,6 @@
+- [x] Inspect repository structure and relevant files.
+- [x] Read existing lib/ai.ts (state confirmed).
+- [x] Draft edit plan for lib/ai.ts per task requirements.
+- [x] Update lib/ai.ts with Groq client + typed request/response + two generation functions + error handling.
+- [x] Run TypeScript/Next lint/build to confirm compilation (next step).
+- [ ] Note: Next build currently fails due to unrelated existing .next type validator errors (app/*.tsx not a module); not caused by lib/ai.ts.
